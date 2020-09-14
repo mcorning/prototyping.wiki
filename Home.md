@@ -7,7 +7,7 @@ For instance, here you will find
 * a Volunteer page (which lists the skills necessary to contribute code to this project)
 * Test Plan (in development)
 
-email [michael@secours.io](mail://michael@secours.io) to volunteer.
+email [michael@secours.io](mailto://michael@secours.io) to volunteer.
 
 
 Stay safe out there...

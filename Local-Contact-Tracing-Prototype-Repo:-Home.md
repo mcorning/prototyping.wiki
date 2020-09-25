@@ -4,7 +4,7 @@ This Wiki includes some files available from the Local Contact Tracing web app. 
 
 For instance, here you will find 
 * the [LCT Specification](https://github.com/mcorning/prototyping/blob/master/Specification.md)
-* [Test Plan](https://github.com/mcorning/prototyping/blob/master/Test Plan.md)
+* [Test Plan](https://github.com/mcorning/prototyping/blob/master/TestPlan.md)
 
 
 * [Field Notes](https://github.com/mcorning/prototyping/blob/master/FieldNotes.md) doc (which we update as we learn more during prototyping)

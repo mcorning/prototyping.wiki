@@ -6,7 +6,7 @@ For instance, here you will find
 * the [LCT Specification](https://github.com/mcorning/prototyping/blob/master/Specification.md)
 * [Field Notes](https://github.com/mcorning/prototyping/blob/master/FieldNotes.md) doc (which we update as we learn more during prototyping)
 * a [Volunteer](https://github.com/mcorning/prototyping/blob/master/Volunteers.md) page (which lists the skills necessary to contribute code to this project)
-* Test Plan (in development)
+* [Test Plan](https://github.com/mcorning/prototyping/blob/master/TestPlan.md)
 
 email [michael@secours.io](mailto://michael@secours.io) to volunteer.
 

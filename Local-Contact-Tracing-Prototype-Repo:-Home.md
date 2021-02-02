@@ -9,9 +9,10 @@ For instance, here you will find
 ## LCT Socket.io.server
 * [LCT socket.io.server](https://github.com/mcorning/socket.io.server) is the repo for all of LCT server's capabilities.
 
+## Volunteer code and or cash
 * a [Volunteer](https://github.com/mcorning/prototyping/blob/master/Volunteers.md) page (which lists the skills necessary to contribute code to this project)
 
-See [Soteria Home Page](http://soteria.id) for additional details and backstory. You can make donations there to help support this project...
+Active development is under the auspices of the Soteria Institute, an Oregon nonprofit. Help the lead dev pay for his coffee and cookies with the donation page at [Soteria Home Page](http://soteria.id). That site will explain how we empower Sisters, our fair city, to stay safe while the virus rages around us.
 
 email [mcorning@soteriaInstitute.org](mailto://mcorning@soteriaInstitute.org) to volunteer.
 

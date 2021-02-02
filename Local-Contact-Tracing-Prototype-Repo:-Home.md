@@ -9,7 +9,7 @@ For instance, here you will find
 
 * a [Volunteer](https://github.com/mcorning/prototyping/blob/master/Volunteers.md) page (which lists the skills necessary to contribute code to this project)
 
-email [michael@secours.io](mailto://michael@secours.io) to volunteer.
+email [mcorning@soteriaInstitute.org](mailto://mcorning@soteriaInstitute.org) to volunteer.
 
 
 Stay safe out there...

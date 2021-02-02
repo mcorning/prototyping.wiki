@@ -5,6 +5,7 @@ This Wiki includes [Local Contact Tracing](https://github.com/mcorning/prototypi
 For instance, here you will find 
 * [LCT Specification](https://github.com/mcorning/prototyping/blob/master/Specification.md) - describes the essence of the application and its invariants. Provides the basis for the Test Plan.
 * [Test Plan](https://github.com/mcorning/prototyping/blob/master/TestPlan.md) - At this writing, the Test Plan documents manual Build Verification Tests only.
+*[Test Code](https://github.com/mcorning/prototyping/blob/master/tests) holds state-based testing code for both the clients and the server. These tests are based on Petri nets like this: [Visitor Workflow](https://github.com/mcorning/prototyping/blob/master/tests/Visitor%20Model.jpg)
 
 ## LCT Socket.io.server
 * [LCT socket.io.server](https://github.com/mcorning/socket.io.server) is the repo for all of LCT server's capabilities.

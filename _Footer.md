@@ -1,1 +1,1 @@
-Mission: Optimize local COVID-19 testing with just-in-time virus exposure alerts so we can balance the risk of infection with the risk of bankruptcy.
+LCT Mission: Optimize local COVID-19 testing with just-in-time virus exposure alerts so we can balance the risk of infection with the risk of bankruptcy.

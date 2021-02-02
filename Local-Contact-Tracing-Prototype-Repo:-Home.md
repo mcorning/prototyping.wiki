@@ -7,7 +7,6 @@ For instance, here you will find
 * [Test Plan](https://github.com/mcorning/prototyping/blob/master/TestPlan.md) - At this writing, the Test Plan documents manual Build Verification Tests only.
 
 
-* [Field Notes](https://github.com/mcorning/prototyping/blob/master/FieldNotes.md) doc (which we update as we learn more during prototyping)
 * a [Volunteer](https://github.com/mcorning/prototyping/blob/master/Volunteers.md) page (which lists the skills necessary to contribute code to this project)
 
 email [michael@secours.io](mailto://michael@secours.io) to volunteer.
